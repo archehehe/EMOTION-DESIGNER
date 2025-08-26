@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emotion Designer - Youth Mental Wellness</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="header__title">Emotion Designer</h1>
+            <p class="header__tagline">Your safe space for emotional wellness and creative expression</p>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <div class="features-grid">
+                <!-- Emotion Art Generator Section -->
+                <section class="card feature-card">
+                    <div class="card__body">
+                        <h2 class="feature-title">🎨 Emotion Art Generator</h2>
+                        <p class="feature-description">Express your feelings through beautiful, meaningful imagery</p>
+                        
+                        <div class="form-group">
+                            <label for="emotionInput" class="form-label">How are you feeling right now?</label>
+                            <input type="text" id="emotionInput" class="form-control" placeholder="Type your emotion (happy, sad, anxious, calm...)">
+                        </div>
+                        
+                        <button id="generateArtBtn" class="btn btn--primary btn--full-width">Generate Art</button>
+                        
+                        <div id="artDisplay" class="art-display hidden">
+                            <div class="art-card">
+                                <img id="artImage" src="" alt="Emotion Art" class="art-image">
+                                <p id="artCaption" class="art-caption"></p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Chatbot Section -->
+                <section class="card feature-card">
+                    <div class="card__body">
+                        <h2 class="feature-title">💬 Empathetic Companion</h2>
+                        <p class="feature-description">Share your thoughts and receive supportive responses</p>
+                        
+                        <div id="chatLog" class="chat-log">
+                            <div class="chat-message chat-message--bot">
+                                <div class="message-bubble">
+                                    Hi! I'm here to listen and support you. How are you feeling today?
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="chat-input-area">
+                            <textarea id="chatInput" class="form-control chat-textarea" placeholder="Share what's on your mind..." rows="3"></textarea>
+                            <button id="sendChatBtn" class="btn btn--primary">Send Message</button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Mood Tracker Section -->
+                <section class="card feature-card">
+                    <div class="card__body">
+                        <h2 class="feature-title">📊 Mood Tracker</h2>
+                        <p class="feature-description">Track your emotional journey and get personalized tips</p>
+                        
+                        <div class="mood-buttons">
+                            <button class="mood-btn" data-mood="happy">😊 Happy</button>
+                            <button class="mood-btn" data-mood="sad">😢 Sad</button>
+                            <button class="mood-btn" data-mood="anxious">😰 Anxious</button>
+                            <button class="mood-btn" data-mood="calm">😌 Calm</button>
+                            <button class="mood-btn" data-mood="angry">😠 Angry</button>
+                            <button class="mood-btn" data-mood="excited">🤩 Excited</button>
+                            <button class="mood-btn" data-mood="confused">🤔 Confused</button>
+                            <button class="mood-btn" data-mood="grateful">🙏 Grateful</button>
+                        </div>
+                        
+                        <div id="moodTip" class="mood-tip hidden">
+                            <h4>💡 Personalized Tip</h4>
+                            <p id="tipText"></p>
+                        </div>
+                        
+                        <div id="moodHistory" class="mood-history">
+                            <h4>Recent Mood Entries</h4>
+                            <ul id="moodList" class="mood-list"></ul>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Emotion Designer. Supporting youth mental wellness through creativity and connection.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
